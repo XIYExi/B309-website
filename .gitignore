@@ -4,6 +4,7 @@
 .pnp.js
 .husky
 .github
+.idea
 
 # testing
 /coverage
